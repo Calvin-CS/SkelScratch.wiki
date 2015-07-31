@@ -1,4 +1,4 @@
-***This page details the JSON that SkelScratch reads. If you want details on how to use SkelScratch look at the "How to use SkelScratch" wiki page***
+***This page details the JSON that SkelScratch reads. If you want details on how to use SkelScratch, look at the "How to use SkelScratch" wiki page***
 
 The highest level is the "bodies" array. It contains the up to six bodies the Kinect v2 can track in indexes 0-5.
 
