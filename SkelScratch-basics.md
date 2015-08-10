@@ -1,1 +1,1 @@
-How to use SkelScratch:
+The basics of SkelScratch are two blocks: The joints block and the handstate block.
