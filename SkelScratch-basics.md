@@ -7,7 +7,7 @@ The first menu is the body select. If two bodies are detected in the frame the k
 
 The second menu is the joint select. It contains 26 joints (all that the kinect v2 supports).
   
-
+  
 The third menu is the coordinate select: x, y, or z.  
 x and y are given in meters from the kinect multiplied by its axis length in Scratch.  
 X is positive to the right when facing the kinect. So if your head was one meter right of the kinect (in its sight), the Body 1, Head, x would be 240. If your head was one meter left, it would be -240. The y coordinate works similarly, 1 meter up is 180.  
