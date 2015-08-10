@@ -15,9 +15,12 @@ The z-coordinate is the distance "out" from the kinect. It is scaled in between 
 <br><br>
 The handstate block allows you to use the placement of your fingers relative to your hand in your scratch projects.  
 It is the second block under "More Blocks" when the extension is loaded.  
-This block also contains three drop down menus.  
-The first is the same as before.  
-The second is just left or right. Left for left hand, right for right hand.  
+This block also contains three drop down menus.
+
+The first is the same as before.
+
+The second is just left or right. Left for left hand, right for right hand.
+
 The third is the handstate. There are five handstates: Unknown, Not Tracked, Open, Closed, and Lasso.  
 Unknown means the kinect is tracking your hand but can't tell its state (or the body is untracked).  
 Not Tracked means the Kinect, while able to track the body, is unable to track the hand (rare).
