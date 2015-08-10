@@ -6,7 +6,7 @@ It is the first block under "More Blocks" when the extension is loaded.  .
 The first menu is the body select. If two bodies are detected in the frame the kinect will assign one as body 1, and the other as body 2. The extension supports up to 6 bodies (the limit of the kinect v2).
 
 The second menu is the joint select. It contains 26 joints (all that the kinect v2 supports).
-
+  
 
 The third menu is the coordinate select: x, y, or z.  
 x and y are given in meters from the kinect multiplied by its axis length in Scratch.  
