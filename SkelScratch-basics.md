@@ -1,4 +1,4 @@
-The basics of SkelScratch are two blocks: The joints block and the handstate block.
+The basics of SkelScratch are two blocks: The joint block and the handstate block.
 
 The joints block allows you to use the coordinates of your joints in your scratch projects.
 It is the first block under "More Blocks" when the extension is loaded.  .
