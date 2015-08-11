@@ -2,7 +2,7 @@ There are four "advanced" blocks in SkelScratch: Body ID, Body ID joint, Body ID
 
 Body ID has simply a body menu. It outputs the body id of the selected body. This allows you to store an ID as a variable, which you can use to track by ID instead of order.
 
-Body ID joint (not yet implemented) is the same as the normal joint block, except instead of using the 1st, 2nd, through 6th bodies, it uses the Body ID input.
+Body ID joint is the same as the normal joint block, except instead of using the 1st, 2nd, through 6th bodies, it uses the Body ID input.
 
 Body ID handstate (not yet implemented) is the same as the normal handstate block, except instead of using the 1st, 2nd, through 6th bodies, it uses the Body ID input.
 
