@@ -1,6 +1,7 @@
-Plug your Kinect into your PC.
-
 SkelScratch exists in two parts: A server that reads from the Kinect, and a client that connects to the server in ScratchX.
+
+Setup:  
+First: Plug your Kinect into your PC.
 
 Part 1a: Downloading and installing the Kinect driver.
 
