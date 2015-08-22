@@ -34,9 +34,9 @@ Go to the start screen, and type in "v1Kinect2JSON", and hit enter.
 
 A window will come up saying "Windows protected your PC". ***Don't click on "OK".*** Click "More info", then click "Run anyway".
 
-A window will popup about "Windows Security Alert". Check the box next to "Public networks", then click "allow access".
-
 The server will now launch.  It might take a minute. Be patient.
+
+A window will popup about "Windows Security Alert". Check the box next to "Public networks", then click "allow access".
 
 Part 2: Launch
 
