@@ -5,7 +5,8 @@ It is the first block under "More Blocks" when the extension is loaded.  .
 
 The first menu is the body select. If two bodies are detected in the frame the kinect will assign one as body 1, and the other as body 2. The extension supports up to 6 bodies (the limit of the kinect v2).
 
-The second menu is the joint select. It contains 26 joints (all that the kinect v2 supports).
+The second menu is the joint select. It contains 26 joints (all that the kinect v2 supports).  
+Note: The Kinect v1 does not support the "Spine Shoulder", both Hand Tips, and both Thumb joints. 
 
 The third menu is the coordinate select: x, y, or z.  
 x and y are given in meters from the kinect multiplied by its axis length in Scratch.  
@@ -26,4 +27,5 @@ Unknown means the kinect is tracking your hand but can't tell its state (or the 
 Not Tracked means the Kinect, while able to track the body, is unable to track the hand (rare).
 Open means your hand is open; the kinect can see your whole palm.
 Closed means your hand is in a fist; the kinect can see none of your palm.
-Lasso means you have two fingers up and two fingers down; the kinect can half of your palm.
+Lasso means you have two fingers up and two fingers down; the kinect can half of your palm.  
+Note: The Kinect v1 does not support handstates. 
