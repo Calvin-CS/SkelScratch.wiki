@@ -9,7 +9,7 @@ Plug your Kinect into your PC.
 
 SkelScratch exists in two parts: A server that reads from the Kinect, and a client that connects to the server in ScratchX.
 
-Part 1a: Downloading and installing the Kinect driver.
+Part 1a: Downloading and installing the Kinect driver.  
 Go to <a href="http://www.microsoft.com/en-us/download/confirmation.aspx?id=40278" target="_blank">Kinect2JSON</a>.  
 The driver will download. Run it. An setup window will open.  
 Accept the terms and conditions and click "install".  
