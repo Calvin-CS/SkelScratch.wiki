@@ -11,8 +11,8 @@ SkelScratch exists in two parts: A server that reads from the Kinect, and a clie
 
 Part 1a: Downloading and installing the Kinect driver.
 
-Go to <a href="http://www.microsoft.com/en-us/download/confirmation.aspx?id=40278" target="_blank">Kinect2JSON</a>.  
-The driver will download. Run it. An setup window will open.  
+Go here to <a href="http://www.microsoft.com/en-us/download/confirmation.aspx?id=40278" target="_blank">Microsoft's website</a> to download the Kinect SDK v1.8.  
+The driver will download automatically. Run it. An setup window will open.  
 Accept the terms and conditions and click "install".  
 Click yes to the "User Account Control" box that pops up.  
 Wait for the driver to install.  
