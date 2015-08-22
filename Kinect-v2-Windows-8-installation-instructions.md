@@ -1,5 +1,3 @@
-# SkelScratch Installation Instructions
-
 ***Preinstallation notes***
 
 SkelScratch requires Windows 8 or newer. Windows 10 has not been tested.  
